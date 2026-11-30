@@ -106,6 +106,7 @@ Reese provided a quick update on the topics covered during the hackathon on Test
 ## TCP Segmentation Offload Without Microbursts: Splitting Pacing Between Host and NIC
 
 * Speaker: **Sebastian Rust**
+* [Paper](https://dl.acm.org/doi/abs/10.1145/3856976)
 * [Slides](https://datatracker.ietf.org/meeting/127/materials/slides-127-iccrg-tcp-segmentation-offload-without-microbursts-01)
 
 * **Lars Eggert**: I want to pace QUIC, any thoughts on that? The other question on how moongen applies a trick to make the NIC pace without all the machinery. I wonder whether that's the work that's possible with other NICs.
