@@ -1,4 +1,4 @@
-# ICCRG Research Group Agenda - IETF 127
+# ICCRG Minutes - IETF 127
 
 * Monday November 16, 09:00 - 11:00 PST
 * Location: Golden Gate 4-5
